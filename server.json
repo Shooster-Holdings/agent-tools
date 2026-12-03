@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Shooster-Holdings/agent-tools",
+  "title": "Shooster Holdings",
+  "description": "Research public portfolio companies, leadership, history, charities and published articles.",
+  "version": "1.0.0",
+  "websiteUrl": "https://shoosterholdings.com",
+  "repository": { "url": "https://github.com/Shooster-Holdings/agent-tools", "source": "github" },
+  "icons": [{ "src": "https://shoosterholdings.com/images/cropped-SH-Cropped-logo.webp", "mimeType": "image/webp" }],
+  "remotes": [{ "type": "streamable-http", "url": "https://shoosterholdings.com/mcp" }]
+}

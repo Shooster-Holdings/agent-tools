@@ -5,5 +5,30 @@
   "description": "Research Shooster Holdings companies and investment criteria using public sources.",
   "homepage": "https://shoosterholdings.com",
   "repository": "https://github.com/Shooster-Holdings/agent-tools",
-  "author": { "name": "Shooster Holdings", "url": "https://shoosterholdings.com" }
+  "author": {
+    "name": "Shooster Holdings",
+    "url": "https://shoosterholdings.com"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Shooster Holdings",
+        "shortDescription": "Research the company portfolio",
+        "longDescription": "Look up current and previous Shooster Holdings portfolio companies, verify leadership and milestones, and compare an opportunity with published investment criteria. The plugin reads public company information.",
+        "developerName": "Shooster Holdings",
+        "category": "Productivity",
+        "websiteURL": "https://shoosterholdings.com",
+        "supportURL": "https://shoosterholdings.com/contact",
+        "privacyPolicyURL": "https://shoosterholdings.com/privacy-policy",
+        "termsOfServiceURL": "https://shoosterholdings.com/terms-of-service",
+        "logo": "./assets/logo.webp",
+        "composerIcon": "./assets/logo.webp",
+        "defaultPrompt": [
+          "Which companies are currently in the Shooster Holdings portfolio?",
+          "Who is on the leadership team?",
+          "How do the published investment criteria apply to my business?"
+        ]
+      }
+    }
+  }
 }
